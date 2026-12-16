@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0.0",
+  "manifestType": "category_manifest",
+  "category": "07_GlobalPass",
+  "displayName": "GlobalPass",
+  "designSystem": "SEED Design V3",
+  "accent": {
+    "main": "#1D4ED8",
+    "dark": "#1E40AF",
+    "soft": "#DBE6FE",
+    "tint": "#F2F6FF",
+    "onAccent": "#FFFFFF"
+  },
+  "packCount": 0,
+  "questionCount": 0,
+  "subjectCount": 0,
+  "packs": [],
+  "updatedAt": "2026-12-16T05:21:56+09:00",
+  "categoryNo": 7,
+  "basePath": "packs/",
+  "generatedBy": "tools/superapp-ingest",
+  "roundCount": 0,
+  "bundleVersion": "3.24.0",
+  "cdnProfile": "plain"
+}

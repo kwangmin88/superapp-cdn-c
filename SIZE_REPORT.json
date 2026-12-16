@@ -1,0 +1,50 @@
+{
+  "generatedAt": "2026-12-16T05:26:54+09:00",
+  "bundleVersion": "3.24.0",
+  "packsRoot": "products/superapp-packs",
+  "stage": "products/superapp-cdn-stage",
+  "packCount": 380,
+  "questionCount": 975065,
+  "plainStagedQuestionCount": 0,
+  "jsonTotalBytes": 13282966427,
+  "jsonTotalMB": 13283.0,
+  "gzipTotalBytes": 159517559,
+  "gzipTotalMB": 159.5,
+  "gzipRatio": 0.0828,
+  "plainStagedBytes": 0,
+  "plainStagedMB": 0.0,
+  "plainStagedPacks": [],
+  "deployTotalBytes": 159517559,
+  "deployTotalMB": 159.5,
+  "githubPagesLimitBytes": 1000000000,
+  "fitsJson": false,
+  "fitsGzip": true,
+  "headroomBytesGB": 840.5,
+  "perCategory": {
+    "06_EuroCert_Master": {
+      "packs": 90,
+      "jsonMB": 394.4,
+      "gzipMB": 32.5
+    },
+    "07_GlobalPass": {
+      "packs": 116,
+      "jsonMB": 585.2,
+      "gzipMB": 48.8
+    },
+    "08_TechCert_Pro": {
+      "packs": 118,
+      "jsonMB": 778.3,
+      "gzipMB": 61.1
+    },
+    "09_LinguaPass_Global": {
+      "packs": 56,
+      "jsonMB": 188.4,
+      "gzipMB": 17.1
+    }
+  },
+  "uncompressedLimitIEC": 1073741824,
+  "part": 3,
+  "partOf": 3,
+  "site": "https://kwangmin88.github.io/superapp-cdn-c/",
+  "fits": true
+}
