@@ -1,7 +1,7 @@
-# superapp-cdn-c — 9대 슈퍼앱 CDN v3.24.0 (Part 3 / 3)
+# superapp-cdn-c — 9대 슈퍼앱 CDN v3.25.0 (Part 3 / 3)
 
-- 카테고리: `06_EuroCert_Master`(90팩) · `07_GlobalPass`(116) · `08_TechCert_Pro`(118) · `09_LinguaPass_Global`(56) — 합계 **380팩 · 975,065문항 · gzip 159.5MB**
-- 루트 매니페스트: `manifest_part3.json` (동일 내용 별칭: `manifest.json`, `manifest-gz.json`)
-- 라우팅 표: `cdn_route.json` · 색인: `GZ_INDEX.json` · 용량: `SIZE_REPORT.json`, `SPLIT_SIZE_REPORT.json`
-- Part 1 (01): https://kwangmin88.github.io/superapp-cdn/ · Part 2 (02~05): https://kwangmin88.github.io/superapp-cdn-b/
-- 팩 URL 규칙: `<cdnBase><카테고리>/packs/<slug>_pack.json.gz` (manifest `file` 값 그대로)
+- 이 사이트는 3분할 배포의 **Part 3** 입니다: 06_EuroCert_Master, 07_GlobalPass, 08_TechCert_Pro, 09_LinguaPass_Global (405팩 · 1,051,836문항 · gzip 174.1MB)
+- Part 1 (01): https://kwangmin88.github.io/superapp-cdn/ — 1,140팩 · 615.2MB
+- Part 2 (02, 03, 04, 05): https://kwangmin88.github.io/superapp-cdn-b/ — 563팩 · 460.6MB
+- 루트 매니페스트: `manifest_part3.json` / 라우팅 표: `cdn_route.json`
+- 전체: v3.25.0 (2026-12-17) · 9카테고리 2,108팩 · 6,597,126문항 · 15,809과목

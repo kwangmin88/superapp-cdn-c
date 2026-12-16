@@ -1,5 +1,6 @@
 {
-  "generatedAt": "2026-12-16T05:26:54+09:00",
+  "generatedAt": "2026-12-17T04:57:05+09:00",
+  "bundleVersion": "3.25.0",
   "files": {
     "06_EuroCert_Master/18-ttalki-es-testdgt_pack.json": {
       "gzBytes": 132849,
@@ -28,6 +29,13 @@
       "sha256": "d75c874b56593273b05f63ad6a08585fc3899949b5347b702413cc1b6486a5e1",
       "sha256Gz": "39aa58bbe43f53613e317593b681fe000b81c513a2fb8afce6937ee0e35f431f",
       "gz": "atfuehrerschein_pack.json.gz"
+    },
+    "06_EuroCert_Master/be-toelatingsexamen-arts-tandarts-2027_pack.json": {
+      "gzBytes": 652614,
+      "rawBytes": 4800687,
+      "sha256": "a79be438d97666321b0f3e3737b45d3742623db6dd9eb1a7eab81999269fd3b3",
+      "sha256Gz": "a73ae17f68232063b8936f4faf4003511c95adc4ccc87bc3b5ce748338db857e",
+      "gz": "be-toelatingsexamen-arts-tandarts-2027_pack.json.gz"
     },
     "06_EuroCert_Master/berijbewijs_pack.json": {
       "gzBytes": 409203,
@@ -266,6 +274,27 @@
       "sha256": "1fd3a20a3fa5bd097f30c44490bf150d83ba8e69bf0b32ec6fac51c5946fa0aa",
       "sha256Gz": "065db8bdad3cbdea6d0e1222ad96db7dc3c71beec3671a4c8fd49a4381bc86ed",
       "gz": "euro-drone-adr-gdpr-2026_pack.json.gz"
+    },
+    "06_EuroCert_Master/euro-epso-ad6-economists-2027_pack.json": {
+      "gzBytes": 473147,
+      "rawBytes": 7476939,
+      "sha256": "9c9ccef1c91f5ff1646cca7f804cf5d81c569c435af017e9e589950209d8bdcf",
+      "sha256Gz": "f91e9e088047833edda6d75bc40c9203bc63affa486420facae42c3af176387c",
+      "gz": "euro-epso-ad6-economists-2027_pack.json.gz"
+    },
+    "06_EuroCert_Master/euro-epso-ad7-audit-2027_pack.json": {
+      "gzBytes": 600171,
+      "rawBytes": 7218386,
+      "sha256": "ec8411bef0a2d662f95297c8a8a50706f5f631abf315f121bc4725519a7380df",
+      "sha256Gz": "736601f6f9571c2ae6a3b52c43e37da657d3980316cc1d9da895bc6b813b72e3",
+      "gz": "euro-epso-ad7-audit-2027_pack.json.gz"
+    },
+    "06_EuroCert_Master/euro-epso-ict-ad7-2027_pack.json": {
+      "gzBytes": 983863,
+      "rawBytes": 6521219,
+      "sha256": "340404969c5aab438addbee23397980e8601c3f5722bce015264ef3e5c5256ec",
+      "sha256Gz": "928cdcb88f884d6b35aa21053e2a7123308093d835dbceea80848a8ef7bbc43d",
+      "gz": "euro-epso-ict-ad7-2027_pack.json.gz"
     },
     "06_EuroCert_Master/euro-eqe-epc-upc-ip-2026_pack.json": {
       "gzBytes": 226836,
@@ -631,6 +660,13 @@
       "sha256Gz": "b4b5f88f9447cded9cb09dca6f32960d9ccaa049c69f392576e3bb66acea1d0c",
       "gz": "xk-matura-shteterore-2027_pack.json.gz"
     },
+    "07_GlobalPass/acca-strategic-professional-2026_pack.json": {
+      "gzBytes": 379799,
+      "rawBytes": 6936216,
+      "sha256": "08a0e2e806afdaa3cf9db872633282372f05a7133244718acd047cb8523fb9ba",
+      "sha256Gz": "e30fd0d685703308f6a1d53aca236856ca885ed41f7494beff72ce2954d21e26",
+      "gz": "acca-strategic-professional-2026_pack.json.gz"
+    },
     "07_GlobalPass/asispass_pack.json": {
       "gzBytes": 1344478,
       "rawBytes": 10777197,
@@ -651,6 +687,13 @@
       "sha256": "fd833fb2a7e62f1fe84a54ef21f3d9bf2e97294cc7aa7d5a8630d3a6e44c1a53",
       "sha256Gz": "b7845421757c8edf41085b9a456055963a925aeb24c46e3cb45bc7ffdf9b1bdc",
       "gz": "bd-bcs-2026_pack.json.gz"
+    },
+    "07_GlobalPass/br-anbima-cpa20-2027_pack.json": {
+      "gzBytes": 773638,
+      "rawBytes": 6020041,
+      "sha256": "670d3f6afddc3afb62dfb48d640b8c403ed10b2bf8e5f2d5a9c05b29e6194ae0",
+      "sha256Gz": "0790a55b62b1c26b9cf8aa3541020fe66ca7bdded02e9b0a194a4eec83e2f96b",
+      "gz": "br-anbima-cpa20-2027_pack.json.gz"
     },
     "07_GlobalPass/br-oab-2026_pack.json": {
       "gzBytes": 2338414,
@@ -680,6 +723,13 @@
       "sha256Gz": "e61a221e51391cac9d2c8aaf70a6d5198e6747cb5039f6f16afc7f0fbea8794e",
       "gz": "bw-bgcse-2027_pack.json.gz"
     },
+    "07_GlobalPass/ca-aset-ethics-2027_pack.json": {
+      "gzBytes": 1072831,
+      "rawBytes": 6994079,
+      "sha256": "7a75d5b1eb920f110358e6e49fe6b50c5b152d8366df45c527e6fc6cf702bd2c",
+      "sha256Gz": "f5da18b4527efe191c9e3306f1f725ec2acc429ce58934ba52b01a69efc7bfdc",
+      "gz": "ca-aset-ethics-2027_pack.json.gz"
+    },
     "07_GlobalPass/ca-au-nz-cpa-ca-anz-immigration-2026_pack.json": {
       "gzBytes": 250820,
       "rawBytes": 3966673,
@@ -707,6 +757,13 @@
       "sha256": "ba1be87248e9d69bcb118aaf8be6ed8695757f9a8ccbb9657b46cbd404ea1aab",
       "sha256Gz": "15b18eef72f02f6076b879cc9c84d104b8f63dd26c42b1ec6472895f4b8ba0d0",
       "gz": "carib-cape-2027_pack.json.gz"
+    },
+    "07_GlobalPass/carib-cape-unit2-2027_pack.json": {
+      "gzBytes": 360257,
+      "rawBytes": 5120871,
+      "sha256": "5e3a6989672cd3834d501f67311779cf0608706b36d19f7f0ea57c0ac4243a2b",
+      "sha256Gz": "accb617cc74b4203dabcdf8ecca676dee4f1dbf993820e514d7b75952a0ceec3",
+      "gz": "carib-cape-unit2-2027_pack.json.gz"
     },
     "07_GlobalPass/cbappass_pack.json": {
       "gzBytes": 514158,
@@ -777,6 +834,13 @@
       "sha256": "d10a5151e9357eff33fed9886c038ab1e78a218fe326b153b1c154f2cb43fd01",
       "sha256Gz": "b9200e34679c1d22f5879111d2810b8e678713a3b61cb4877796da63fef4bc68",
       "gz": "cr-paa-2026_pack.json.gz"
+    },
+    "07_GlobalPass/cr-pnee-bachillerato-2027_pack.json": {
+      "gzBytes": 641858,
+      "rawBytes": 4580260,
+      "sha256": "1620cc383a737f5cb2fe11a673e42f9d4d553cf6f3fdbe66be02d6c454990609",
+      "sha256Gz": "863b2f1503a95f1a0ecdfe88c91ce947eaf5054d3d420eb61e46d4e5366569b2",
+      "gz": "cr-pnee-bachillerato-2027_pack.json.gz"
     },
     "07_GlobalPass/csecpass_pack.json": {
       "gzBytes": 322635,
@@ -890,6 +954,13 @@
       "sha256Gz": "ae0d0ea8fb808f32b4a5d953591b7a3fa2172499d2c69ae14c480f26a20607c8",
       "gz": "global-animal-health-woah-onehealth-2026_pack.json.gz"
     },
+    "07_GlobalPass/global-apmg-cp3p-ppp-2026_pack.json": {
+      "gzBytes": 488468,
+      "rawBytes": 6735803,
+      "sha256": "59b5721aed936feccece890d35896c57595ed7d763552253d6d7b756c8f3bd9a",
+      "sha256Gz": "3755771216548fc5e3887fb1451bfc4aee7da813e29a28ac65d5458e6987d8d9",
+      "gz": "global-apmg-cp3p-ppp-2026_pack.json.gz"
+    },
     "07_GlobalPass/global-asme9-api653-b313-2026_pack.json": {
       "gzBytes": 382265,
       "rawBytes": 3932368,
@@ -924,6 +995,20 @@
       "sha256": "d9e173c3c499b2013d4487ccd21702bb74d07ec57a1bad89159dfcd3dd88732f",
       "sha256Gz": "638b5f90292261e1583866d955148ebcbee8fcd3d584f3dd4ea7b95f9fa321fb",
       "gz": "global-bwm-polar-hkc-marine-2026_pack.json.gz"
+    },
+    "07_GlobalPass/global-cambridge-as-level-2028_pack.json": {
+      "gzBytes": 821715,
+      "rawBytes": 5135141,
+      "sha256": "44c10c0d185211dffc9e050f92219a7f64950befad1c436db6ac8411754707ba",
+      "sha256Gz": "08a787d6b21e614aa97fbd51d063df653764da9193f8c54f3fdde5cf7ca7ed66",
+      "gz": "global-cambridge-as-level-2028_pack.json.gz"
+    },
+    "07_GlobalPass/global-cambridge-igcse-sciences-2027_pack.json": {
+      "gzBytes": 845291,
+      "rawBytes": 4791502,
+      "sha256": "5c15805f9bb262199eee4e049d35269457f0885a762a7ad69ee01659424a4231",
+      "sha256Gz": "def4a5c0d0ba3144223816dbf462581f7355dce5fba59eea4ce72635443462a8",
+      "gz": "global-cambridge-igcse-sciences-2027_pack.json.gz"
     },
     "07_GlobalPass/global-cbam-steel-alu-pcf-2026_pack.json": {
       "gzBytes": 231743,
@@ -987,6 +1072,13 @@
       "sha256": "b57451dce656e1e9ff588d820dd4f9d7e82c3128648e40c92c220f0297c919d6",
       "sha256Gz": "b7b7bb5576446ce83038d3ec8c98f8b778e2ab11debc21f9dff51a70472151e0",
       "gz": "global-fiata-iata-dgr-ics-cips-2026_pack.json.gz"
+    },
+    "07_GlobalPass/global-flight-dispatch-icao121-etops-2026_pack.json": {
+      "gzBytes": 387865,
+      "rawBytes": 7878324,
+      "sha256": "d9c235e0b8e4747b1f995b6d2649619434dd9c96612c6e69e2ed85deac6149af",
+      "sha256Gz": "cf2e58f49c39ed739768032bab29a3fcb692c1e5c5fb3d29ed2f7022145df400",
+      "gz": "global-flight-dispatch-icao121-etops-2026_pack.json.gz"
     },
     "07_GlobalPass/global-gap-msc-asc-coldchain-gdp-2026_pack.json": {
       "gzBytes": 549738,
@@ -1289,6 +1381,13 @@
       "sha256Gz": "bcf2bef5bde4d5c700f57a3f4ca3fef4f5edf1e2073dbcb242fd83a66883e452",
       "gz": "latam-tax-customs-labor-2026_pack.json.gz"
     },
+    "07_GlobalPass/ls-lgcse-sciences-2027_pack.json": {
+      "gzBytes": 869182,
+      "rawBytes": 4708214,
+      "sha256": "0809e6bbc5f2a65fccbd52cd00c9ef620c641acd653b4d26d4cc9a32548be723",
+      "sha256Gz": "c1e1336d4603e7b4b824990b7cc6d509fa9474517e6dff47377043e7fd190e69",
+      "gz": "ls-lgcse-sciences-2027_pack.json.gz"
+    },
     "07_GlobalPass/mx-enarm-2026_pack.json": {
       "gzBytes": 516362,
       "rawBytes": 6801829,
@@ -1351,6 +1450,13 @@
       "sha256": "7c696457e2a6de10888df6fb20bb97a15e89ca94b25a321656b25be16de1b6fc",
       "sha256Gz": "6f416d1515de36fa87d29f23d3d34a8a2da7b7176a8a568202432607b54c9130",
       "gz": "pe-enam-2026_pack.json.gz"
+    },
+    "07_GlobalPass/pe-unmsm-deco-2027_pack.json": {
+      "gzBytes": 520850,
+      "rawBytes": 4588537,
+      "sha256": "b42c0aae823b8b603e9c8964df10ec4bab92e332dba7ea55ced3df4eaeee18a7",
+      "sha256Gz": "64cad915782c4f03eef8dc5490bdedbb2a52a381cbf64cf6fa505f2b34366e13",
+      "gz": "pe-unmsm-deco-2027_pack.json.gz"
     },
     "07_GlobalPass/ph-cpale-2026_pack.json": {
       "gzBytes": 855479,
@@ -1428,6 +1534,20 @@
       "sha256": "0f61d12465c29cc8c90352424e31c845651081a17d6b17dd3e4989d5f76c9560",
       "sha256Gz": "4b53fc5cd27db02dd267024b67732722eb352d2d3a987e7baffe1a3e65ae7c9e",
       "gz": "ykspass_pack.json.gz"
+    },
+    "07_GlobalPass/za-sapc-pharmacy-assistant-2027_pack.json": {
+      "gzBytes": 723194,
+      "rawBytes": 5636140,
+      "sha256": "6cfa1bf3cb540431671531cab0980b2427f9ac6e604bf451f1b1f274387cfe69",
+      "sha256Gz": "920274baf7b6af689d48b562ecbb348c800ce1c210cc9cdfe3a017993caff94e",
+      "gz": "za-sapc-pharmacy-assistant-2027_pack.json.gz"
+    },
+    "07_GlobalPass/zm-ecz-grade12-2027_pack.json": {
+      "gzBytes": 260144,
+      "rawBytes": 5066833,
+      "sha256": "e5c8fbac60d58ffaab32a15a00bbb460bfdd63fc904272f6a3ad157c90e10993",
+      "sha256Gz": "ed5d2146d1e6ec8132a9106b84f24d11c4119369ea80c1a2591724ffc73b7819",
+      "gz": "zm-ecz-grade12-2027_pack.json.gz"
     },
     "07_GlobalPass/zw-zimsec-olevel-2027_pack.json": {
       "gzBytes": 249519,
@@ -1534,6 +1654,13 @@
       "sha256Gz": "025b90e9f76d27d1af649ddc3ae04235662f4811faa7d6b3e3e0df3443739020",
       "gz": "githubcertpro_pack.json.gz"
     },
+    "08_TechCert_Pro/global-aace-tcm-ccp-psp-evp-2026_pack.json": {
+      "gzBytes": 439368,
+      "rawBytes": 7506469,
+      "sha256": "081e01d2b0c040442c9cf136f236cce00747026863d731982090398c3be94433",
+      "sha256Gz": "a532bc74a292f4f63035792b5b15819b76c452778e5cc24d0cddfb3008abe502",
+      "gz": "global-aace-tcm-ccp-psp-evp-2026_pack.json.gz"
+    },
     "08_TechCert_Pro/global-acoustics-noise-control-ince-2026_pack.json": {
       "gzBytes": 325395,
       "rawBytes": 6162495,
@@ -1603,6 +1730,34 @@
       "sha256": "3008a4a652db214750a76af91eea36d0688c9da68edd2093ef425a417c7f1bde",
       "sha256Gz": "7235fbacf8a64c7a4dfb5055f740511fc8e1ae472d2f3dd786d659a3307e087d",
       "gz": "global-geotech-tunnel-ec7-tbm-2026_pack.json.gz"
+    },
+    "08_TechCert_Pro/global-isaca-ccs-2027_pack.json": {
+      "gzBytes": 573587,
+      "rawBytes": 5320248,
+      "sha256": "866c9211446cbe8ff533bda3d4063563405f39903c7887d29324bad024952ffb",
+      "sha256Gz": "c7b4f17fa87790cfa1e2db40a927af14b299106377dda15d8c57e15ef161bf59",
+      "gz": "global-isaca-ccs-2027_pack.json.gz"
+    },
+    "08_TechCert_Pro/global-isc2-cc-2027_pack.json": {
+      "gzBytes": 469114,
+      "rawBytes": 5519044,
+      "sha256": "6c0d4eadd86ef4d4911e573a0e370719e80cad38b76a6083e1fec78af4206260",
+      "sha256Gz": "449358297cb3f315b96dfdb48cb50b9f3483631b8fb4e552184326af853d6ddc",
+      "gz": "global-isc2-cc-2027_pack.json.gz"
+    },
+    "08_TechCert_Pro/global-isc2-cgrc-2027_pack.json": {
+      "gzBytes": 234571,
+      "rawBytes": 5827621,
+      "sha256": "70ae79eb76d684f6866768fab9c87075ace6dc15dd44c7cf46cd1be54119a589",
+      "sha256Gz": "4a2cf9a266fadbf91e3b1ab76195d333ec1d779fb5bdc67641b3329430dbf82c",
+      "gz": "global-isc2-cgrc-2027_pack.json.gz"
+    },
+    "08_TechCert_Pro/global-isc2-csslp-2027_pack.json": {
+      "gzBytes": 389650,
+      "rawBytes": 6096830,
+      "sha256": "1fb5b6201a392f76c6f557ebf7afd8b777afd0baab54233d7ca6a0c0bc9da84e",
+      "sha256Gz": "47ae70df41c8aaf9be10ad89e88d1d59d1cfcc67cfa4e08bf46b7a2e9ae6b3b7",
+      "gz": "global-isc2-csslp-2027_pack.json.gz"
     },
     "08_TechCert_Pro/global-oilgas-well-control-sems-2026_pack.json": {
       "gzBytes": 267525,
@@ -1750,6 +1905,13 @@
       "sha256": "5016488b8a7499e5921112fd2c9e35f919f3eb07b90b9613563df80fafbdf68f",
       "sha256Gz": "16f11062b553c265c7b1e86a592603aefd083c39e5c167b5f6200cf7682ff10c",
       "gz": "tech-am-gdt-cmm-metrology-2026_pack.json.gz"
+    },
+    "08_TechCert_Pro/tech-bicsi-rcdd-ict-infrastructure-2026_pack.json": {
+      "gzBytes": 493284,
+      "rawBytes": 7381306,
+      "sha256": "7d1f6ea95f01b520c288e54170ca5b4f8762ce013950aff3e8b700edfc0cc760",
+      "sha256Gz": "d67d1d2a547da964ed28d485c7e5b304390624676a50697cad793f49649dd3af",
+      "gz": "tech-bicsi-rcdd-ict-infrastructure-2026_pack.json.gz"
     },
     "08_TechCert_Pro/tech-biopharma-cgt-mrna-cmc-2026_pack.json": {
       "gzBytes": 422610,
@@ -1904,6 +2066,13 @@
       "sha256": "16437974e630d99c6e1c1c850d9aaa795d41fc2e457e7ef85188988deee281b4",
       "sha256Gz": "38fc4aa225c5f22fc846906ea9469b04898a5ea46c284361823ab92021963ba8",
       "gz": "tech-nbic-boiler-pv-inspector-2026_pack.json.gz"
+    },
+    "08_TechCert_Pro/tech-nuclear-qa-nqa1-iso19443-2026_pack.json": {
+      "gzBytes": 401843,
+      "rawBytes": 5770324,
+      "sha256": "04e8f72e290444ea51e88762ccfb1f5156c26fe2fa84ba9d79ad106af7123187",
+      "sha256Gz": "199b9aa9d7afe88b99fe2102cb9c23f8b563e79313c0b34da57624ca8ca542e4",
+      "gz": "tech-nuclear-qa-nqa1-iso19443-2026_pack.json.gz"
     },
     "08_TechCert_Pro/tech-observability-otel-sre-2026_pack.json": {
       "gzBytes": 242726,
@@ -2149,6 +2318,13 @@
       "sha256": "d5a1ffec0f54ee863b09b789f5d73af95904f1d9f1a3e9827c76491840369435",
       "sha256Gz": "1a57016178781f7cb655c88b69cda44487766985d2a12794c4a9327a9d919674",
       "gz": "us-ia-irrigation-pro_pack.json.gz"
+    },
+    "08_TechCert_Pro/us-icc-code-inspection-2027_pack.json": {
+      "gzBytes": 687143,
+      "rawBytes": 5280237,
+      "sha256": "da37e50b709690cb594bba7d1f20699c4bf1f930686f7cedf13b71c166217a50",
+      "sha256Gz": "52eca95f5c764781593cc1f8b5a7362bf7498fbe92ce38ee65686a4c68159eb3",
+      "gz": "us-icc-code-inspection-2027_pack.json.gz"
     },
     "08_TechCert_Pro/us-ift-cfs-pro_pack.json": {
       "gzBytes": 1133511,
