@@ -1,50 +1,40 @@
 {
-  "generatedAt": "2026-12-17T04:57:05+09:00",
-  "bundleVersion": "3.25.0",
+  "generatedAt": "2026-12-23T09:41:01+09:00",
+  "bundleVersion": "3.30.1",
   "part": 3,
-  "partOf": 3,
+  "partOf": 5,
   "site": "https://kwangmin88.github.io/superapp-cdn-c/",
   "manifest": "manifest_part3.json",
   "categories": [
-    "06_EuroCert_Master",
-    "07_GlobalPass",
-    "08_TechCert_Pro",
-    "09_LinguaPass_Global"
+    "01_자격의정석",
+    "04_CertAtlas_US"
   ],
-  "packCount": 405,
-  "questionCount": 1051836,
-  "subjectCount": 4390,
-  "jsonTotalMB": 2095.2,
-  "gzipTotalBytes": 174061006,
-  "gzipTotalMB": 174.1,
-  "deployTotalBytes": 174061006,
-  "deployTotalMB": 174.1,
+  "packCount": 752,
+  "questionCount": 2953128,
+  "subjectCount": 20680,
+  "jsonTotalMB": 12354.4,
+  "gzipTotalBytes": 799621741,
+  "gzipTotalMB": 799.6,
+  "deployTotalBytes": 799621741,
+  "deployTotalMB": 799.6,
   "githubPagesLimitBytes": 1000000000,
-  "headroomBytes": 825938994,
-  "headroomMB": 825.9,
-  "usagePercent": 17.4,
+  "headroomBytes": 200378259,
+  "headroomMB": 200.4,
+  "usagePercent": 80.0,
   "fitsGzip": true,
   "fits": true,
   "perCategory": {
-    "06_EuroCert_Master": {
-      "packs": 94,
-      "jsonMB": 420.4,
-      "gzipMB": 35.2
+    "01_자격의정석": {
+      "packs": 539,
+      "questionCount": 2246807,
+      "gzipBytes": 500171813,
+      "gzipMB": 500.2
     },
-    "07_GlobalPass": {
-      "packs": 129,
-      "jsonMB": 659.4,
-      "gzipMB": 56.9
-    },
-    "08_TechCert_Pro": {
-      "packs": 126,
-      "jsonMB": 827.0,
-      "gzipMB": 64.8
-    },
-    "09_LinguaPass_Global": {
-      "packs": 56,
-      "jsonMB": 188.4,
-      "gzipMB": 17.1
+    "04_CertAtlas_US": {
+      "packs": 213,
+      "questionCount": 706321,
+      "gzipBytes": 299449928,
+      "gzipMB": 299.4
     }
   }
 }
